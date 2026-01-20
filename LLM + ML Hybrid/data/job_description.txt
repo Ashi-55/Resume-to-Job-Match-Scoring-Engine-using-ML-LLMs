@@ -1,0 +1,13 @@
+We are looking for a Senior Machine Learning Engineer.
+
+Responsibilities:
+- Build and deploy ML models using PyTorch and TensorFlow.
+- Experience with NLP and Large Language Models (LLMs).
+- Strong proficiency in Python and SQL.
+- Knowledge of MLOps tools like Docker, Kubernetes, and MLflow.
+- Ability to write clean, maintainable code.
+
+Requirements:
+- 5+ years of experience in ML.
+- Masters or PhD in Computer Science.
+- Experience with cloud platforms like AWS or GCP.

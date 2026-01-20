@@ -1,0 +1,19 @@
+Jane Doe
+Machine Learning Engineer
+
+Summary:
+Passionate ML Engineer with 4 years of experience building predictive models.
+
+Skills:
+- Languages: Python, Java, C++
+- Frameworks: Scikit-learn, TensorFlow, Keras
+- Tools: Git, Docker, Jupyter
+- Cloud: AWS (EC2, S3)
+
+Experience:
+- Developed a recommendation system using collaborative filtering.
+- Optimized data pipelines for large-scale datasets.
+- Deployed models to production using Flask.
+
+Education:
+- B.S. in Computer Science, University of Tech.
